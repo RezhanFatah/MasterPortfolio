@@ -1,2 +1,8 @@
 .DS_Store
 .vercel
+# secrets and old Next.js build leftovers: never commit (the whole repo folder is served as the site)
+.env*
+node_modules/
+.next/
+*.tsbuildinfo
+next-env.d.ts
